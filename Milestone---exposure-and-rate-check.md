@@ -1,0 +1,2 @@
+See the last plot in the [this notebook](https://github.com/tburnett/lat_timing/blob/master/notebooks/exposure%20development.ipynb).
+It represents data in a 5-degree cone about the Vela pulsar for the full year 2009. The exposure varies by a factor of two, the orbital precession is apparent. The number of photons detected tracks fairly well. 
